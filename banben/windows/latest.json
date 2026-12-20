@@ -1,11 +1,11 @@
 {
-  "version": "0.5.8",
-  "notes": "新增周计划只读轮播与网页入口，显示实际进度条、计入完成量和剩余量（开关默认关闭）；汇率新增俄罗斯卢布（RUB）。",
-  "pub_date": "2026-12-09T07:48:28.243Z",
+  "version": "0.5.9",
+  "notes": "卖家岛 0.5.9：新增 Win11/Win10 任务栏嵌入与「藏经阁」快捷入口、全屏/最大化白名单自动隐藏、停稳防误触与避让关闭按钮；升级 GPU 流畅开合动画；落地 Lucian 13 项美化、欧利作息调优及 OTP 日志脱敏加固。",
+  "pub_date": "2026-12-20T07:27:05.117Z",
   "platforms": {
     "windows-x86_64": {
-      "url": "https://raw.githubusercontent.com/kid1419/maijiadao/main/banben/windows/%E5%8D%96%E5%AE%B6%E5%B2%9B_0.5.8_x64-setup.exe",
-      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVTM3VHclJNOEtYTXg2T2xPQjAxOUcrODdTVDJYK1hkTmRyLzU4ZzU1T1lPWU96T1pycDBvRTdVVnp0OXlYYmdzYyszV3h4Z1JzU3FOeC92ZFhXTWxwck5XWThEZFdDdWdjPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk2ODAxNzQ1CWZpbGU65Y2W5a625bKbXzAuNS44X3g2NC1zZXR1cC5leGUJdmVyc2lvbjowLjUuOApyMG9rK2E0VHBRMVdFQmxUUUlCbDNuV2xUbUVFc0FBYWhPbDVNYzhja0lzU0FFT0dyNmtNYjV0cjBMSllqTXpuYklvWTVRU21kM1FWWXMrU3RJdjdEdz09Cg=="
+      "url": "https://raw.githubusercontent.com/kid1419/maijiadao/main/banben/windows/%E5%8D%96%E5%AE%B6%E5%B2%9B_0.5.9_x64-setup.exe",
+      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVTM3VHclJNOEtYTTJWUys3TzVGTW1TOU5OVHovWDBjbFF1M0MzdXo1dDVjMkkwb0NMK0YrRUI2MWxnd1BVc1hUb3BQMUcveVVrZFY4UGdQUW1mWnJxSXp4WGhYeGtvU0FrPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk3NzUxNTcyCWZpbGU65Y2W5a625bKbXzAuNS45X3g2NC1zZXR1cC5leGUJdmVyc2lvbjowLjUuOQprV2xHNnVUS21IRitXYTQrV3BtVXZRNW4xYkxrbjVQMDc0T1o2L2xpbDZ1L2hCamI0Nk9xZWZyYVFRNUZQS1dxdjRYRGhEQUM1UnFIYVdUb3o1UkxCUT09Cg=="
     }
   }
 }
